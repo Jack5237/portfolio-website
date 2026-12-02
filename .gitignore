@@ -25,7 +25,8 @@ out/
 .DS_Store
 
 # Dev Tools
-.claude/
+.claude/*
+!.claude/settings.json
 .serena/
 .tokensave/
 
